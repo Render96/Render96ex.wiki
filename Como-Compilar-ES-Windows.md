@@ -1,3 +1,5 @@
+Translation done by (Discord ID) Speed Weed#7103
+
 Instrucciones de sm64ex gracias a [fgs](https://github.com/sm64pc/sm64ex/wiki/Compiling-on-Windows), editado por DorfDork and the Render96 team
 ### Instalando MSYS2.
 

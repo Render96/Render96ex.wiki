@@ -33,7 +33,7 @@ For example, if you want to build the US version, there should be a ROM file cal
 
 If during the build process you get messages saying that the ROM has an incorrect hash, there is a possibility that it's a V64 ROM that needs to be byteswapped. To do that, use [this web tool](https://hack64.net/tools/swapper.php).
 
-### Run `make`. To turn certain features on and off, append any needed [build flags](https://github.com/sm64pc/sm64pc/wiki/Build-options) to your `make` invocation like so:
+### Run `make`. To turn certain features on and off, append any needed [build flags](https://github.com/Render96/Render96ex/wiki/Build-Arguments) to your `make` invocation like so:
 
 ```
 make HIGHFPS=1 -j4

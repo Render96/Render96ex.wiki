@@ -28,3 +28,7 @@
 
 >* Worked on: translation code, bug fixes
 
+<img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="32" height="32">   [**@ineedhelpbad**](https://github.com/ineedhelpbad) <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="16" height="16"> 
+
+>* Worked on: translation code, bug fixes
+

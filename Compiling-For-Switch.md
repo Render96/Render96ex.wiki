@@ -17,19 +17,32 @@ git clone https://github.com/Render96/Render96ex.git -b alpha
 cd Render96ex
 ```
 
-Then execute the following command.
+### FOR MODELS (OPTIONAL)
+
+Go to the Render96 Discord and download the latest model pack from the #download channel.
+
+Extract the contents of the zip file (actors folder) into Render96ex alpha's actors folder (make sure that when it prompts you to replace files that you do so) and delete the build folder if it exists.
+
+### Run `make`. To turn certain features on and off, append any needed [build flags](https://github.com/Render96/Render96ex/wiki/Build-Arguments) to your `make` invocation like so:
 
 ```
 make TARGET_SWITCH=1 -j4
 ```
-There are additional options that can be enabled at compile time by appending them to the `make` invocation, e.g.
-```
-make TARGET_SWITCH=1 BETTERCAMERA=1 NODRAWINGDISTANCE=1 -j4
-```
-
-Check out the [build arguments](https://github.com/Render96/Render96ex/wiki/Build-Arguments) page for a full list of build flags
 
 Make sure you copy the res folder along with the NRO!
+
+
+### FOR TEXTURES (OPTIONAL)
+
+Download the Render96 texture pack [here](https://github.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK)
+
+Make sure you are using master for this branch
+
+Once downloaded, extract it. You should get a folder inside of RENDER96-HD-TEXTURE-PACK-master that is called git.
+
+You will need to copy it. Go to Render96ex/build/us-pc/res. Paste the folder you extracted and copied earlier (gfx) into the res folder. 
+
+It will ask if you want to replace the files of the same name in the existing gfx folder, click yes. Get out from the res folder and open your game.
 
 ### 4. Run.
 The NRO is in `build/{lang}_nx`. Rename it to `sm64.nro` and copy it to `sdmc:/switch/sm64`. Run using hbmenu.

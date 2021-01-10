@@ -26,6 +26,7 @@ Extract the contents of the zip file (actors folder) into Render96ex alpha's act
 ### Run `make`. To turn certain features on and off, append any needed [build flags](https://github.com/Render96/Render96ex/wiki/Build-Arguments) to your `make` invocation like so:
 
 ```
+source $DEVKITPRO/switchvars.sh
 make TARGET_SWITCH=1 -j4
 ```
 

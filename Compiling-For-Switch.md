@@ -1,7 +1,7 @@
-Instructions from sm64ex provided by [fgs](https://github.com/fgsfdsfgs/sm64ex/wiki/Compiling-for-Nintendo-Switch), edited by dorfdork
+Instructions from sm64ex provided by [fgs](https://github.com/fgsfdsfgs/sm64ex/wiki/Compiling-for-Nintendo-Switch), edited by DorfDork
 
 ### 1. Build the game for your native platform.
-See [the upstream wiki](https://github.com/sm64pc/sm64pc/wiki) for directions. Needed to get the tools required to build the game. If you're using MSYS2 on Windows, switch to the MINGW64/32 environment and build it there.
+Check out [home](https://github.com/Render96/Render96ex/wiki) for directions. Needed to get the tools required to build the game. If you're using MSYS2 on Windows, switch to the MINGW64/32 environment and build it there.
 
 ### 2. Obtain the toolchain and dependencies.
 You will need the latest version of devkitA64 and some Switch portlibs. You can install the dependencies using dkp-pacman:

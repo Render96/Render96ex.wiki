@@ -19,7 +19,7 @@ pacman -S unzip make git mingw-w64-i686-gcc mingw-w64-x86_64-gcc mingw-w64-i686-
 
 ### Obter o código fonte.
 
-Faça download do [git] (https://gitforwindows.org/) e execute:
+Faça download do [git](https://gitforwindows.org/) e execute:
 
 ```
 git clone https://github.com/Render96/Render96ex.git -b alpha

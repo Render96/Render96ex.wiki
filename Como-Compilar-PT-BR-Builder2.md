@@ -1,3 +1,5 @@
+Translation done by (Discord ID) GomesBR#0806
+
 ### 1. Instalando o **MSYS2**
 * 1a. Faça download aqui: https://github.com/msys2/msys2-installer/releases/download/2021-01-05/msys2-x86_64-20210105.exe
 * 1b. Se esse URL não estiver funcionando, vá para https://www.msys2.org/ e clique no link após "Download the installer: [Nome da Versão Recente do MSYS]"

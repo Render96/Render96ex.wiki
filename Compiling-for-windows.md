@@ -47,7 +47,7 @@ Make sure you are using master for this branch
 
 Once downloaded, extract it. You should get a folder inside of RENDER96-HD-TEXTURE-PACK-master that is called git.
 
-You will need to copy it. Go to Render96ex-alpha/build/us-pc/res. Paste the folder you extracted and copied earlier (gfx) into the res folder. 
+You will need to copy it. Go to Render96ex/build/us-pc/res. Paste the folder you extracted and copied earlier (gfx) into the res folder. 
 
 It will ask if you want to replace the files of the same name in the existing gfx folder, click yes. Get out from the res folder and open your game.
 

@@ -1,4 +1,4 @@
-Instructions from sm64ex provided by [fgs](https://github.com/fgsfdsfgs/sm64ex/wiki/Compiling-for-Nintendo-Switch), edited by DorfDork
+Instructions from sm64ex provided by [fgs](https://github.com/fgsfdsfgs/sm64ex/wiki/Compiling-for-Nintendo-Switch), edited by DorfDork and the Render96 team
 
 ### 1. Build the game for your native platform.
 Check out [home](https://github.com/Render96/Render96ex/wiki) for directions. Needed to get the tools required to build the game. If you're using MSYS2 on Windows, switch to the MINGW64/32 environment and build it there.

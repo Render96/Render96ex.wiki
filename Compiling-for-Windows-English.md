@@ -36,7 +36,7 @@ If during the build process you get messages saying that the ROM has an incorrec
 ### Run `make`. To turn certain features on and off, append any needed [build flags](https://github.com/sm64pc/sm64pc/wiki/Build-options) to your `make` invocation like so:
 
 ```
-make HIGHFPS=1
+make HIGHFPS=1 -j4
 ```
 
 ### FOR TEXTURES (OPTIONAL)

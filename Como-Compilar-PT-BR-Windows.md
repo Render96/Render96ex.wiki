@@ -1,9 +1,9 @@
-Instruções do sm64ex fornecido por [fgs] (https://github.com/sm64pc/sm64ex/wiki/Compiling-on-Windows), editado por DorfDork e o elenco do Render96.
+Instruções do sm64ex fornecido por [fgs](https://github.com/sm64pc/sm64ex/wiki/Compiling-on-Windows), editado por DorfDork e o elenco do Render96.
 ### Instalação do MSYS2.
 
 Instale MSYS2 através desse site: https://github.com/msys2/msys2-installer/releases/download/2021-01-05/msys2-x86_64-20210105.exe
 
-Se o URL não estiver funcionando, faça download da versão mais nova do instalador do MSYS2 [nesse site] (https://github.com/msys2/msys2-installer/releases) e instale-o.
+Se o URL não estiver funcionando, faça download da versão mais nova do instalador do MSYS2 [nesse site](https://github.com/msys2/msys2-installer/releases) e instale-o.
 
 Execute o prompt do `MINGW64` se desejar fazer montagem do executável para sistemas operacionais de 64-bits, ou então `MINGW32` para sistemas de 32-bits.
 
@@ -32,7 +32,7 @@ Para cada região (Japonesa (JP)/Americana (US)/Europeia (EU)) que você quiser 
 
 Por exemplo, se você quiser montar um executável para a versão americana, você deverá ter um arquivo de ROM nomeado `baserom.us.z64` no diretório do Render96ex (Próximo ao arquivo Makefile).
 
-Se você receber um aviso dizendo que o arquivo ROM tem um hash incorreto, é provável que esse arquivo ROM esteja no formato `.V64` e seja necessário fazer byteswap. Para isso, use [essa ferramenta] (https://hack64.net/tools/swapper.php).
+Se você receber um aviso dizendo que o arquivo ROM tem um hash incorreto, é provável que esse arquivo ROM esteja no formato `.V64` e seja necessário fazer byteswap. Para isso, use [essa ferramenta](https://hack64.net/tools/swapper.php).
 
 ### PARA OS MODELOS (Opcional)
 
@@ -40,7 +40,7 @@ Vá para o Discord do Render96 e faça download do último pacote de modelos no 
 
 Extraia os conteúdos do arquivo ZIP (a pasta ACTORS) na pasta ACTORS do Render96ex Alpha (substitua os arquivos se ele pedir) e apague a pasta BUILD se ela existir.
 
-### Execute `make`. Para desativar / ativar certas opções ou conteúdos, acrescente quaisquer [build flags] (https://github.com/Render96/Render96ex/wiki/Build-Arguments) para sua linha de código `make`. Ele ficará dessa forma:
+### Execute `make`. Para desativar / ativar certas opções ou conteúdos, acrescente quaisquer [build flags](https://github.com/Render96/Render96ex/wiki/Build-Arguments) para sua linha de código `make`. Ele ficará dessa forma:
 
 ```
 make HIGHFPS=1 -j4
@@ -48,7 +48,7 @@ make HIGHFPS=1 -j4
 
 ### PARA AS TEXTURAS (Opcional)
 
-Faça download do pacote de texturas do Render96 [aqui] (https://github.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK).
+Faça download do pacote de texturas do Render96 [aqui](https://github.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK).
 
 Certifique-se de estar usando o branch MASTER para essa instalação.
 

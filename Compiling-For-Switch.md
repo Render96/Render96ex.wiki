@@ -23,7 +23,9 @@ Then execute the following command.
 make TARGET_SWITCH=1 -j4
 ```
 There are additional options that can be enabled at compile time by appending them to the `make` invocation, e.g.
-`make TARGET_SWITCH=1 BETTERCAMERA=1 NODRAWINGDISTANCE=1 -j4`:
+```
+make TARGET_SWITCH=1 BETTERCAMERA=1 NODRAWINGDISTANCE=1 -j4
+```
 
 Check out the [build arguments](https://github.com/Render96/Render96ex/wiki/Build-Arguments) page for a full list of build flags
 

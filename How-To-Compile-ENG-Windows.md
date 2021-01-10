@@ -53,7 +53,7 @@ Download the Render96 texture pack [here](https://github.com/pokeheadroom/RENDER
 
 Make sure you are using master for this branch
 
-Once downloaded, extract it. You should get a folder inside of RENDER96-HD-TEXTURE-PACK-master that is called git.
+Once downloaded, extract it. You should get a folder inside of RENDER96-HD-TEXTURE-PACK-master that is called gfx.
 
 You will need to copy it. Go to Render96ex/build/us-pc/res. Paste the folder you extracted and copied earlier (gfx) into the res folder. 
 

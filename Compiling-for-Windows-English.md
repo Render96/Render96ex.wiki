@@ -1,4 +1,4 @@
-Guide originally from sm64ex by fgs, edited by dorfdork and the Render96 team.
+Instructions from sm64ex provided by [fgs](https://github.com/sm64pc/sm64ex/wiki/Compiling-on-Windows), edited by DorfDork and the Render96 team
 ### Set up MSYS2.
 
 Install MYSYS2 from here: https://github.com/msys2/msys2-installer/releases/download/2021-01-05/msys2-x86_64-20210105.exe

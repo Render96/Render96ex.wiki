@@ -54,7 +54,7 @@ Faça download do pacote de texturas do Render96 [aqui](https://github.com/pokeh
 
 Certifique-se de estar usando o branch MASTER para essa instalação.
 
-Assim que tiver feito download, extraia. Você deverá ter uma pasta dentro do RENDER96-HD-TEXTURE-PACK-master que está nomeada como GIT.
+Assim que tiver feito download, extraia. Você deverá ter uma pasta dentro do RENDER96-HD-TEXTURE-PACK-master que está nomeada como GFX.
 
 Você vai precisar copiá-lo. Vá para Render96ex/build/us-pc/res. Cole a pasta que você extraiu e copiou antes (GFX) na pasta RES.
 

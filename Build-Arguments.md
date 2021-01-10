@@ -1,4 +1,5 @@
-Originally from sm64ex by fgs, edited by DorfDork
+Instructions from sm64ex provided by [fgs](https://github.com/sm64pc/sm64ex/wiki/Build-options), edited by DorfDork and the Render96 team
+
 Here's a list of currently available build options that turn certain features on or off. Append them to your `make` invocation when building, like so: `make FEATURE=1 OTHER_FEATURE=0`.
 
 If you're unsure whether you need to specify an option or not, just don't do it, its default value will be used automatically.

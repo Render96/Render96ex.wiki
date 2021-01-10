@@ -10,19 +10,22 @@ You will need the latest version of devkitA64 and some Switch portlibs. You can 
 ```
 
 ### 3. Build.
-Obtain the `switch` branch of this repo, then `cd` to its directory and execute
+
+Obtain the Render96ex Alpha source code by executing the following:
 ```
-source $DEVKITPRO/switchvars.sh
-make -j4
+git clone https://github.com/Render96/Render96ex.git -b alpha
+cd Render96ex
+```
+
+Then execute the following command.
+
+```
+make TARGET_SWITCH=1 -j4
 ```
 There are additional options that can be enabled at compile time by appending them to the `make` invocation, e.g.
-`make BETTERCAMERA=1 NODRAWINGDISTANCE=1 -j4`:
-* `BETTERCAMERA`: enables [analog camera movement](https://github.com/FazanaJ/puppycam) and the camera settings menu (default 0);
-* `NODRAWINGDISTANCE`: enables the "unlimited draw distance" patch (default 0; some gameplay-related discrepancies may occur);
-* `HIGHFPS`: enables 60 fps interoplated (default 0);
-* `MODELPACK`: disables billboard calls and other small snipets of code that the Render96 model pack needs to look correct (default 0);
-* `EXT_OPTIONS_MENU`: enables the extended options menu (default 1; press R in the pause menu to open it);
-* `TEXTURE_FIX`: enables texture fixes for smoke and other textures (default 0).
+`make TARGET_SWITCH=1 BETTERCAMERA=1 NODRAWINGDISTANCE=1 -j4`:
+
+Check out the [build arguments](https://github.com/Render96/Render96ex/wiki/Build-Arguments) page for a full list of build flags
 
 Make sure you copy the res folder along with the NRO!
 

@@ -1,4 +1,4 @@
-CÓMO EDITAR ARCHIVOS DE GUARDADO
+### CÓMO EDITAR ARCHIVOS DE GUARDADO
 1. Ve a tu carpeta de Appdata.
    1a. Presiona la tecla de Windows + R.
    1b. Escribe "appdata" y presiona Enter.

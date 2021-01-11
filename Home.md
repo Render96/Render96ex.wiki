@@ -2,6 +2,8 @@
 
 This wiki is made to present information about compiling and quick access to developer notes.
 
+[[How to move model mods from sm64ex into Render96ex alpha]]
+
 ### Build Arguments
 Notes on what arguments do and how to enable them
 

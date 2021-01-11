@@ -1,4 +1,4 @@
-Translation done by (Discord ID) GomesBR#0806
+Translation done by (Discord ID) [GomesBR#0806](https://github.com/GomesBR)
 
 ### 1. Instalando o **MSYS2**
 * 1a. Faça download aqui: https://github.com/msys2/msys2-installer/releases/download/2021-01-05/msys2-x86_64-20210105.exe

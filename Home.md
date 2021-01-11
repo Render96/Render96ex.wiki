@@ -1,4 +1,4 @@
-# Welcome to the Render6ex Wiki!
+# Welcome to the Render96ex Wiki!
 
 This wiki is made to present information about compiling and quick access to developer notes.
 

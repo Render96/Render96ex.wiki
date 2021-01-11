@@ -30,8 +30,6 @@ cd Render96ex
 
 ### Copiar os arquivos ROM(s) para a extração de conteúdo.
 
-Para cada região (Japonesa (JP)/Americana (US)/Europeia (EU)) que você quiser montar um executável, coloque o arquivo ROM em `./baserom.<região>.z64` para fazer a extração de conteúdo.
-
 Por exemplo, se você quiser montar um executável para a versão americana, você deverá ter um arquivo de ROM nomeado `baserom.us.z64` no diretório do Render96ex (Próximo ao arquivo Makefile).
 
 Se você receber um aviso dizendo que o arquivo ROM tem um hash incorreto, é provável que esse arquivo ROM esteja no formato `.V64` e seja necessário fazer byteswap. Para isso, use [essa ferramenta](https://hack64.net/tools/swapper.php).

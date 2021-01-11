@@ -1,3 +1,5 @@
+Translation done by (Discord ID) [GomesBR#0806](https://github.com/GomesBR)
+
 ### INSTRUÇÕES PARA EDITAR O JOGO SALVO
 1. Navegue até a pasta AppData.
  1a. Pressione a Tecla Windows + R.

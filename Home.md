@@ -1,1 +1,36 @@
-Welcome to the Render96ex wiki!
+# Welcome to the Render6ex Wiki!
+
+This wiki is made to present information about compiling and quick access to developer notes.
+
+### Build Arguments
+Notes on what arguments do and how to enable them
+
+[[Build Arguments]]
+
+### Guides for general compiling in ENG:
+
+[[How To Compile ENG Builder2]]
+
+[[How To Compile ENG Windows]]
+
+[[How To Compile ENG Linux]]
+
+### Guides for general compiling in ES:
+
+[[Como Compilar ES Builder2]]
+
+[[Como Compilar ES Windows]]
+
+[[Como Compilar ES Linux]]
+
+### Guides for general compiling in PT-BR:
+
+[[Como Compilar PT BR Builder2]]
+
+[[Como Compilar PT BR Windows]]
+
+[[Como Compilar PT BR Linux]]
+
+### Guides for compiling to Switch
+
+[[How To Compile For Switch]]

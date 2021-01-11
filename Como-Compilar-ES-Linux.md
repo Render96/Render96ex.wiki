@@ -1,3 +1,5 @@
+Translation done by (Discord ID) Speed Weed#7103
+
 ### Instalando las dependencias.
 
 Ingresa este comando para instalar los paquetes necesarios para compilar Render96ex:

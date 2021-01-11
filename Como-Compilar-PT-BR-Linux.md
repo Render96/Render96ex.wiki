@@ -1,3 +1,5 @@
+Translation done by (Discord ID) [GomesBR#0806](https://github.com/GomesBR)
+
 ### Instalar as dependências.
 
 Digite esse comando para instalar os pacotes necessários para montar o Render96ex:

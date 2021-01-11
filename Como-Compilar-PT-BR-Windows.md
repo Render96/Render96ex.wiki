@@ -1,4 +1,4 @@
-Translation done by (Discord ID) GomesBR#0806
+Translation done by (Discord ID) [GomesBR#0806](https://github.com/GomesBR)
 
 Instruções do sm64ex fornecido por [fgs](https://github.com/sm64pc/sm64ex/wiki/Compiling-on-Windows), editado por DorfDork e o elenco do Render96.
 ### Instalação do MSYS2.

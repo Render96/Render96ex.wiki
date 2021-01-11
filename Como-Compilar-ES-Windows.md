@@ -30,9 +30,6 @@ cd Render96ex
 
 ### Copia el baserom(s) para la extracción de archivos.
 
-Por cada versión (jp/us/eu) de la que quieras compilar un ejecutable, pon un ROM existente en
-`./baserom.<version>.z64` para la extracción de archivos.
-
 Por ejemplo, si quieres compilar la versión US, debe haber un archivo ROM llamado `baserom.us.z64` en el directorio Render96ex (osea junto al Makefile).
 
 Si durante el proceso de compilado encuentras un mensaje de error indicando que tu baserom tiene el hash incorrecto, puede que sea un .v64 al que le debes realizar un byteswap. Para hacer eso, utiliza [esta herramienta](https://hack64.net/tools/swapper.php).

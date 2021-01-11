@@ -31,6 +31,14 @@ Notes on what arguments do and how to enable them
 
 [[Como Compilar PT BR Linux]]
 
-### Guides for compiling to Switch
+### Guides for Compiling to Switch
 
 [[How To Compile For Switch]]
+
+### Guides for Save Editing
+
+[[Save Editing ENG]]
+
+[[Save Editing ES]]
+
+[[Save Editing PT BR]]

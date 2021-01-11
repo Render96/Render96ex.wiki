@@ -20,6 +20,10 @@
 
 >* Worked on: builder2, bug fixes
 
+<img src="https://avatars1.githubusercontent.com/u/72323920?s=400&u=f0e3c12852c5a531222c53d500a27eec1284ec0c&v=4" width="32" height="32">   [**@PeachyPeach**](https://github.com/PeachyPeachSM64) <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="16" height="16"> 
+
+>* Worked on: Dynos, Smo movement
+
 <img src="https://cdn.discordapp.com/avatars/198421425311318026/b348b2ac33bb123541bdf14316120ce4.png?size=128" width="32" height="32">   [**@GateGuy**](https://github.com/GateGuy/) <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="16" height="16"> 
 
 >* Worked on: increased delay on star select, delay on credits, leave ending, angry mom penguin, draw distance settings

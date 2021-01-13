@@ -45,6 +45,7 @@ It will ask if you want to replace the files of the same name in the existing gf
 
 ### 4. Run.
 The NRO is in `build/{lang}_nx`. Rename it to `sm64.nro` and copy it to `sdmc:/switch/sm64`. Run using hbmenu.
+
 Make sure you copy the res folder along with the NRO!
 
 ### Additional info

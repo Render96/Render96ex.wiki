@@ -42,6 +42,8 @@ Extract the contents of the zip file (actors folder) into Render96ex alpha's act
 
 ```
 make HIGHFPS=1 -j4
+
+You need `MODELPACK=1' if using the model pack
 ```
 
 ### FOR TEXTURES (OPTIONAL)

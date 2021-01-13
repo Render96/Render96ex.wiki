@@ -31,6 +31,8 @@ Extrae los contenidos del archivo zip (carpeta actors) en Render96ex alpha/actor
 
 ```
 make HIGHFPS=1 -j4
+
+Necesita "MODELPACK = 1" si usa el paquete de modelos
 ```
 
 ### PARA LAS TEXTURAS (OPCIONAL)

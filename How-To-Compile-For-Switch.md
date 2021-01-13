@@ -31,9 +31,6 @@ source $DEVKITPRO/switchvars.sh
 make TARGET_SWITCH=1 -j4
 ```
 
-Make sure you copy the res folder along with the NRO!
-
-
 ### FOR TEXTURES (OPTIONAL)
 
 Download the Render96 texture pack [here](https://github.com/pokeheadroom/RENDER96-HD-TEXTURE-PACK)
@@ -48,6 +45,7 @@ It will ask if you want to replace the files of the same name in the existing gf
 
 ### 4. Run.
 The NRO is in `build/{lang}_nx`. Rename it to `sm64.nro` and copy it to `sdmc:/switch/sm64`. Run using hbmenu.
+Make sure you copy the res folder along with the NRO!
 
 ### Additional info
 By default A/B is bound to B/Y, because switch-sdl2 swaps A/B and X/Y to match the X360 positions and I don't like the fix I used in `oldtesting`.

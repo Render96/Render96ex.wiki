@@ -4,7 +4,7 @@ Instructions from sm64ex provided by [fgs](https://github.com/fgsfdsfgs/sm64ex/w
 Check out [home](https://github.com/Render96/Render96ex/wiki) for directions. Needed to get the tools required to build the game. If you're using MSYS2 on Windows, switch to the MINGW64/32 environment and build it there.
 
 ### 2. Obtain the toolchain and dependencies.
-You will need the latest version of [devkitA64](https://github.com/devkitPro/installer/releases) and some Switch portlibs. 
+You will need the latest version of [devkitA64](https://devkitpro.org/wiki/Getting_Started) and some Switch portlibs. 
 You can install the dependencies using dkp-pacman, use pacman instead if on windows:
 ```
 (dkp-)pacman -S devkitA64 devkitpro-pkgbuild-helpers libnx switch-tools switch-mesa switch-libdrm_nouveau switch-sdl2
@@ -29,6 +29,10 @@ Extract the contents of the zip file (actors folder) into Render96ex alpha's act
 ```
 source $DEVKITPRO/switchvars.sh
 make TARGET_SWITCH=1 -j4
+```
+### If you are using the model pack, make sure to have this make flag included:
+```
+make TARGET_SWITCH=1 MODELPACK=1 -j4
 ```
 
 ### FOR TEXTURES (OPTIONAL)

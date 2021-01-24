@@ -12,8 +12,7 @@ Install these dependencies on Windows
 pacman -S unzip make git python3
 ```
 
-If on linux follow this:
-You can install the dependencies using dkp-pacman:
+You can install the dependencies using dkp-pacman, use pacman if on windows:
 ```
 (dkp-)pacman -S devkitA64 devkitpro-pkgbuild-helpers libnx switch-tools switch-mesa switch-libdrm_nouveau switch-sdl2
 ```

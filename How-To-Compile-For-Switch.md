@@ -51,7 +51,7 @@ You will need to copy it. Go to Render96ex/build/us-pc/res. Paste the folder you
 It will ask if you want to replace the files of the same name in the existing gfx folder, click yes. Get out from the res folder and open your game.
 
 ### 4. Run.
-The NRO is in `build/{lang}_nx`. Rename it to `sm64.nro` and copy it to `sdmc:/switch/sm64`. Run using hbmenu.
+The NRO is in `build/{lang}_nx`. Copy it to `sdmc:/switch/sm64`. Run using hbmenu.
 
 Make sure you copy the res folder along with the NRO!
 

@@ -1,22 +1,26 @@
 Instructions from sm64ex provided by [fgs](https://github.com/fgsfdsfgs/sm64ex/wiki/Compiling-for-Nintendo-Switch), edited by DorfDork and the Render96 team
 
 ### 1. Build the game for your native platform.
-Check out [home](https://github.com/Render96/Render96ex/wiki) for directions. Needed to get the tools required to build the game. If you're using MSYS2 on Windows, switch to the MINGW64/32 environment and build it there.
+You need to go to [home](https://github.com/Render96/Render96ex/wiki) and build for your native platform. It is important that you do this part first before compiling with devkit. If you're on windows follow the windows guide and use mingw64. Follow the linux guide if on linux.
 
 ### 2. Obtain the toolchain and dependencies.
-You will need the latest version of [devkitA64](https://devkitpro.org/wiki/Getting_Started) and some Switch portlibs. 
-You can install the dependencies using dkp-pacman, use pacman instead if on windows:
+You will need the latest version of [devkitA64](https://devkitpro.org/wiki/Getting_Started) and some Switch portlibs.
+Use the Graphical Installer if on windows and install. Use the msys64 located in `C:\devkitPro\msys2` from this point on.
+
+Install these dependencies
+```
+pacman -S unzip make git python3
+```
+
+If on linux follow this:
+You can install the dependencies using dkp-pacman:
 ```
 (dkp-)pacman -S devkitA64 devkitpro-pkgbuild-helpers libnx switch-tools switch-mesa switch-libdrm_nouveau switch-sdl2
 ```
 
 ### 3. Build.
-
-Obtain the Render96ex Alpha source code by executing the following:
-```
-git clone https://github.com/Render96/Render96ex.git -b alpha
-cd Render96ex
-```
+Use the `cd` command to go to the location where you have the repo compiled from step 1.
+Ex `cd Render96ex`
 
 ### FOR MODELS (OPTIONAL)
 

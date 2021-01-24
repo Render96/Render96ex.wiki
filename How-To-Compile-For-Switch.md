@@ -5,7 +5,7 @@ You need to go to [home](https://github.com/Render96/Render96ex/wiki) and build 
 
 ### 2. Obtain the toolchain and dependencies.
 You will need the latest version of [devkitA64](https://devkitpro.org/wiki/Getting_Started) and some Switch portlibs.
-Use the Graphical Installer if on windows and install. Use the msys64 located in `C:\devkitPro\msys2` from this point on.
+Use the Graphical Installer if on windows and install. Use the mingw64 located in `C:\devkitPro\msys2` from this point on.
 
 Install these dependencies on Windows
 ```

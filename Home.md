@@ -4,6 +4,10 @@ This wiki is made to present information about compiling and quick access to dev
 
 [[How to move model mods from sm64ex into Render96ex alpha]]
 
+### Building Quick Help
+
+[[Help FAQ]]
+
 ### Build Arguments
 Notes on what arguments do and how to enable them
 

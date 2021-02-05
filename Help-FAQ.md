@@ -56,6 +56,52 @@ Error | What causes it | Builder Solution | Manual Solution
 ---
 ==========================================
 
+Controller Layout
+
+==========================================
+In Game Value | PS4 | XBOX | Switch Pro 
+--- | --- | --- | --- 
+1000 | Cross | A | B
+1001 | Circle | B | A
+1002 | Square | X | Y
+1003 | Triangle | Y | X
+1004 | Select | Select | Select 
+1006 | Start | Start | Start 
+1007 | L3 | L3 | L3
+1008 | R3 | R3 | R3
+1009 | L1 | L1 | L1
+100A | R1 | R1 | R1
+100B | Dpad Up | Dpad Up | Dpad Up
+100C | Dpad Down | Dpad Down | Dpad Down
+100D | Dpad Left | Dpad Left | Dpad Left
+100E | Dpad Right | Dpad Right | Dpad Right
+101A | L2 | L2 | L2
+101B | R2 | R2 | R2
+---
+==========================================
+
+Keyboard Layout
+
+==========================================
+In Game Value | Keyboard Key | N64 Button
+--- | --- | ---
+(0026) | L | A
+(0033) | , | B
+(0039) | SPACE BAR | START BUTTON
+(0036) | RIGHT SHIFT | R BUTTON
+(002A) | LEFT SHIFT | L BUTTON
+(0025) | K | Z BUTTON
+(0148) | UP ARROW | C UP
+(0150) | DOWN ARROW | C DOWN
+(014B) | LEFT ARROW | C LEFT
+(014D) | RIGHT ARROW | C RIGHT
+(0011) | W | STICK UP
+(001F) | S | STICK DOWN
+(001E) | A | STICK LEFT
+(0020) | D | STICK RIGHT
+---
+==========================================
+
 BUILD FLAGS 
 
 ==========================================

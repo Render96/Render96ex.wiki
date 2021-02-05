@@ -35,7 +35,7 @@ MSYS immediately closes after opening | ??? | Move the whole builder folder to a
 baserom.us.z64 has the wrong hash! | Your ROM is a byteswapped ROM, not a .z64. | Convert it into a .z64 using the following tool: https://hack64.net/tools/swapper.php. | Same Solution
 x86_64-w64-mingw32/bin/ld.exe: collect2.exe: error: ld returned 1 exit status: | Your MSYS is most likely very outdated. | Try Re-installing dependencies. If the error persits, re-install MSYS. | Update binutils typing the following command in the MSYS console,  "pacman -S mingw-w64-x86_64-binutils".                                                        
 After compiling succesfully, "Assertion failed": | If a condition supposed to hold true does not hold true, the assertion fails. | Delete sm64config.txt located at appdata/roaming/"repo name" and re-open the game. | Same Solution
-waiting for unfinished jobs... | RAM usage exceeded your computer's capability. | Lower your building speed. | Reduce the number of cores used by the computer is manual compiling is being used. 
+waiting for unfinished jobs... | RAM usage exceeded your computer's capability. | Lower your building speed. | Reduce the number of cores used by the computer if manual compiling is being used. 
 error: mingw32: key "4A6129F4E4B84AE46ED7F635628F528CF3053E04" | Database is corruped. | Re-install MSYS2 completely. | Same Solution
 unhandled exception has occurred in your application: | The application code didn't handle exceptions properly. | Install the newest microsoft.net framework found at: https://www.microsoft.com/en-us/download/details.aspx?id=42643. | Same Solution
 error: failed to init transaction (unable to lock database) | Pacman file already exists | Remove /var/lib/pacman/db.lck | Same Solution

@@ -24,6 +24,10 @@
 
 >* Worked on: Dynos, Smo movement
 
+<img src="https://avatars.githubusercontent.com/u/69868583?s=400&u=6dd095a5957feabf02340b4e8319d68a4d180554&v=4" width="32" height="32">   [**@s4Ys369**](https://github.com/s4Ys369) <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="16" height="16"> 
+
+>* Worked on: Cheaterex
+
 <img src="https://cdn.discordapp.com/avatars/198421425311318026/b348b2ac33bb123541bdf14316120ce4.png?size=128" width="32" height="32">   [**@GateGuy**](https://github.com/GateGuy/) <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="16" height="16"> 
 
 >* Worked on: increased delay on star select, delay on credits, leave ending, angry mom penguin, draw distance settings

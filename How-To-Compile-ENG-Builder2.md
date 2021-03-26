@@ -28,9 +28,9 @@ Select your msys folder
 * 5b. Select your ROM (Builder2 will rename it for you when you select it)
 
 ### 6. Navigate to the "Models" or "Conversions" page of the builder and hit Install or Update Render96.<br/>*To keep using the new Goddard head by BWGLite hit Install/Update Render96 each time after you hit Clear Repo on the Manage page—the flying Mario head is not part of the external DynOS Render96 model pack that Builder2 backs up when clearing repo/us_pc*
-* 6a. Choose any options that you want. The ones that don't work with this pack will be deselected automatically
-* 6b. On the Options page: **CLICK** "Better Camera or any options you want"
-* 6c. Go to the "Patches" page, there you will find different patches to change the game around a bit
+* 6a. The Model Pack build option should automatically get selected. It makes the pack look correct, so it's advised you keep it selected
+* 6b. On the Options page: **CLICK** "High FPS" and/or "Texture Fix"
+* 6c. ~~Go to the "Patches" page, there you will find different patches to change the game around a bit.~~ Currently there is no known patch that works with alpha, but that will surely change in the future
 * 6d. Go to the "Textures" page, here you can pick a texture pack for your game
 * 6e. Hit **Compile**, and that should be it
 

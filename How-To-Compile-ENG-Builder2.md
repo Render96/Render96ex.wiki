@@ -23,18 +23,20 @@ Select your msys folder
 * It should be a **.z64**, **.n64** or **.v64**
 * If you have an .exe instead of an .n64 / .z64 / .v64 delete it, run an antivirus scan if you tried to run it before
 * If you have a .v64 or .n64, Builder2 converts those to .z64 when you select them, so you don't need to worry about that anymore
-* If you get an error about the baserom having the wrong hash, that means the ROM you selected is extended or a romhack. Ensure you're providing an unmodified ROM
+* If you get an error about the baserom having the wrong hash, that means the ROM you selected is extended or a ROM hack. Ensure you're providing an unmodified ROM
 * 5a. Hit Download
 * 5b. Select your ROM (Builder2 will rename it for you when you select it)
 
-### 6. Navigate to the "Models" or "Conversions" page of the builder and hit Install or Update Render96.<br/>*To keep using the new Goddard head by BWGLite hit Install/Update Render96 each time after you hit Clear Repo on the Manage page—the flying Mario head is not part of the external DynOS Render96 model pack that Builder2 backs up when clearing repo/us_pc*
+### 6. Navigate to the "Models" or "Conversions" page of the builder and hit Install or Update Render96 and (if not installed yet) Install Goddard<br/>
+*To keep using the new Goddard head by BWGLite hit Install/Update Render96 and Install Goddard each time after you hit Clear Repo on the Manage page—the flying Mario head is not part of the external DynOS Render96 model pack that Builder2 backs up when clearing repo/us_pc*
 * 6a. The Model Pack build option should automatically get selected. It makes the pack look correct, so it's advised you keep it selected
 * 6b. On the Options page: **CLICK** "High FPS" and/or "Texture Fix"
 * 6c. ~~Go to the "Patches" page, there you will find different patches to change the game around a bit.~~ Currently there is no known patch that works with alpha, but that will surely change in the future
 * 6d. Go to the "Textures" page, here you can pick a texture pack for your game
 * 6e. Hit **Compile**, and that should be it
 
-7. **A desktop shortcut will be created by default** and the build folder should pop up from your Render96ex-alpha repo folder. This should contain the game .exe (sm64.us.f3dex2e) and all of the files needed. Make sure you keep these files with the sm64.us.f3dex2e .exe file if you want to move them! You may also click the **Launch** button next to the Compile button to launch the game.
+### 7. A desktop shortcut will be created by default and the build folder should pop up from your Render96ex-alpha repo folder.
+This should contain the game .exe (sm64.us.f3dex2e) and all of the files needed. Make sure you keep these files with the sm64.us.f3dex2e .exe file if you want to move them! You may also click the **Launch** button next to the Compile button to launch the game.
 
 
 Voila, the build should be done. Enjoy!

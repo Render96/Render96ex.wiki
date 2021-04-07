@@ -33,9 +33,9 @@ Notes on what arguments do and how to enable them
 
 [[Como Compilar PT BR Builder2]]
 
-[Como Compilar PT BR Windows](https://github.com/Render96/Render96ex/wiki/Como-Compilar-PT-BR-Windows)
+[Como Compilar Manual PT BR Windows](https://github.com/Render96/Render96ex/wiki/Como-Compilar-PT-BR-Windows)
 
-[Como Compilar PT BR Linux](https://github.com/Render96/Render96ex/wiki/Como-Compilar-PT-BR-Linux)
+[Como Compilar Manual PT BR Linux](https://github.com/Render96/Render96ex/wiki/Como-Compilar-PT-BR-Linux)
 
 ### Guides for Compiling to Switch
 

@@ -113,7 +113,7 @@ NODRAWINGDISTANCE=1
 TEXTURE_FIX=1 
 EXTERNAL_DATA=1
 
-(For a complete list and the usage of each of those, refer to [build flags](https://github.com/Render96/Render96ex/wiki/Build-Arguments) (Note: MODELPACK and HIGHFPS are Render96ex-alpha exclusive build flags))
+(For a complete list and the usage of each of those, refer to [build flags](https://github.com/Render96/Render96ex/wiki/Build-Arguments) (Note: MODELPACK is a Render96ex-alpha exclusive build flags))
 
 ==========================================
 

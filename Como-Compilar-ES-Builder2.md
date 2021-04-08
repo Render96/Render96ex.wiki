@@ -28,14 +28,13 @@ selecciona tu carpeta de msys
 * Si tienes un error sobre que tu baserom tiene el hash erroneo, significa que el ROM que elegiste está extendedido o es un romhack. Asegurate que tu ROM no esté modificado.
 * 5a. Selecciona tu ROM (Builder2 lo renombrará por ti cuando lo selecciones)
 
-### 6. Navega hasta la pestaña "Models" en el builder y haz click en "Render96"
-* 6a. Selecciona cualquier opción que quieras, las que no son compatibles se deseleccionarán automaticamente.
-* 6b. Ve a la pestaña "Options" haz click en "Better Camera" y en otras opciones que quieras-
-* 6c. Ve a la pestaña "Patches", ahí hayarás distinto parches para modificar el juego.
-* 6d. Ve a la pestaña "Textures", ahí podrás elegir entre distintos paquetes de texturas.
-* 6e. Haz click en el boton "Compile". Este debería ser el último paso.
+### 6. Navega hasta la pestaña "Conversions" en el builder y haz click en el botón que dice "Install Render96 and Install Goddard"
+* 6a. Ve a la pestaña "Options" **HAZ CLICK** en "High FPS y Model Pack"
+* 6b. Ve a la pestaña "Textures", ahí podrás elegir entre distintos paquetes de texturas.
+* 6c. Haz click en el boton **Compile**. Este debería ser el último paso.
 
-7. **Se creará un acceso directo en el escritorio** y la carpeta build aparecerá en tu directorio Render96ex-alpha. Esta carpeta contiene el .exe del juego (sm64.us.f3dex2e) y todos los otros archivos necesarios. Asegurate de mantener estos archivos junto con el archivo sm64.us.f3dex2e .exe si deseas moverlo! También puedes apretar el botón **Launch** que se encuantra junto al botón Compile para ejecutar el juego.
+### 7. **Se creará un acceso directo en el escritorio** y la carpeta build aparecerá en tu directorio Render96ex-alpha. Esta carpeta contiene el .exe del juego (sm64.us.f3dex2e) y todos los otros archivos necesarios. Asegurate de mantener estos archivos junto con el archivo sm64.us.f3dex2e .exe si deseas moverlo! También puedes apretar el botón **Launch** que se encuantra junto al botón Compile para ejecutar el juego.
 
+### 8. Una vez que abras el juego, apreta el botón de Pausa, luego el botón Z y ve a la opción "MODELS", activa "Render96"
 
 Voila, la compilación está completada! Disfrute su juego!

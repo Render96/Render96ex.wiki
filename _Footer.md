@@ -40,3 +40,7 @@
 
 >* Worked on: translation code, bug fixes
 
+<img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="32" height="32">   [**@Speed-Weed**](https://github.com/Speed-Weed) <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="16" height="16"> 
+
+>* Worked on: guides, help faq, translations
+

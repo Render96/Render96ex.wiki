@@ -30,7 +30,7 @@ Extrae los contenidos del archivo zip (carpeta actors) en Render96ex alpha/actor
 ### Ejecuta `make`. Para prender y apagar ciertas cosas, agrega las [build flags](https://github.com/Render96/Render96ex/wiki/Build-Arguments) necesarias a tu comando `make` como en este ejemplo:
 
 ```
-make HIGHFPS=1 -j4
+make MODELPACK=1 -j4
 
 Necesita "MODELPACK = 1" si usa el paquete de modelos
 ```

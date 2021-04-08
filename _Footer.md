@@ -7,7 +7,7 @@
 >* Lead Render96 Coder
 >* Worked on: translations, switch port, image refactoring, luigi code
 
-<img src="https://pbs.twimg.com/profile_images/1294969011697057795/mXjl-me5_400x400.jpg" width="32" height="32">   [**@DorfDork**](https://twitter.com/DorfDork) <img src="https://cdn.cms-twdigitalassets.com/content/dam/help-twitter/twitter-logo.png" width="16" height="16"> 
+<img src="https://pbs.twimg.com/profile_images/1368812085895921664/pota-k2I_400x400.jpg" width="32" height="32">   [**@DorfDork**](https://twitter.com/DorfDork) <img src="https://cdn.cms-twdigitalassets.com/content/dam/help-twitter/twitter-logo.png" width="16" height="16"> 
 
 >* Leads Render96 Project
 >* Worked on: luigi code, blargg, motos

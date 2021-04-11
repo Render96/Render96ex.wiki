@@ -1,6 +1,6 @@
 ### 1.  Installing **MSYS2** 
 * 1a. Download here: (64-bit is recommended)<br/>
-  64-bit: https://github.com/msys2/msys2-installer/releases/download/2021-02-15/msys2-x86_64-20210215.exe<br/>
+  64-bit: https://github.com/msys2/msys2-installer/releases/download/2021-02-28/msys2-x86_64-20210228.exe<br/>
   32-bit: https://github.com/msys2/msys2-installer/releases/download/2020-05-17/msys2-i686-20200517.exe
 * 1b. If this link is dead, go to https://github.com/msys2/msys2-installer/releases/latest and click on the link that ends in **.exe** (not .sfx.exe)
 * 1c. Run the installer
@@ -17,7 +17,7 @@ Select your msys folder
 
 ### 4. Ensure these options are selected
 * 4a. On the Source page: **Click Render96ex** branch: **Alpha**
-* 4b. On the Options page: **CHECK** "Download Only Latest Changes": "Repo" to speed up repo download and save a bit of space, and (if you want) change any other options on the Options page
+* 4b. On the Savable Options page: **CHECK** "Download Only Latest Changes": "Repo" to speed up repo download and save some space, and (if you want) change any other options on this page
 
 ### 5. Secure a copy of Super Mario 64 (US) (We will never tell you how to do this)
 * It should be a **.z64**, **.n64** or **.v64**
@@ -28,7 +28,7 @@ Select your msys folder
 * 5b. Select your ROM (Builder2 will rename it for you when you select it)
 
 ### 6. Navigate to the "Conversions" page of the builder and select "Install Render96 and Install Goddard"
-* 6a. On the Options page: **CLICK** "High FPS & Model Pack"
+* 6a. On the Options page: **CLICK** "Model Pack"
 * 6b. Go to the "Textures" page, here you can pick a texture pack for your game
 * 6c. Hit **Compile**, and that should be it
 

@@ -29,7 +29,7 @@ Select your msys folder
 
 ### 6. Navigate to the "Models" page of the builder, check Render96, and click "Install DynOS Packs"
 * 6a. Go to the "Textures" page, here you can pick a texture pack for your game
-* 6b. On the "Overview" page, verify Model Pack is selected, and check if you're satisfied with your current settings
+* 6b. On the "Overview" page, check if you're satisfied with your current settings
 * 6c. Hit **Compile**, and that should be it
 
 ### 7. **A desktop shortcut will be created by default** and the build folder should pop up from your Render96ex-alpha repo folder. This should contain the game .exe (sm64.us.f3dex2e) and all of the files needed. Make sure you keep these files with the sm64.us.f3dex2e .exe file if you want to move them! You may also click the **Launch** button next to the Compile button to launch the game.

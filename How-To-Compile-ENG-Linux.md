@@ -27,9 +27,7 @@ Extract the contents of the zip file (actors folder) into Render96ex alpha's act
 ### Run `make`. To turn certain features on and off, append any needed [build flags](https://github.com/Render96/Render96ex/wiki/Build-Arguments) to your `make` invocation like so:
 
 ```
-make MODELPACK=1 -j4
-
-You need `MODELPACK=1' if using the model pack
+make -j4
 ```
 
 ### FOR TEXTURES (OPTIONAL)

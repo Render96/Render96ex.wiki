@@ -43,9 +43,7 @@ Extraia os conteúdos do arquivo ZIP (a pasta ACTORS) na pasta ACTORS do Render9
 ### Execute `make`. Para desativar / ativar certas opções ou conteúdos, acrescente quaisquer [build flags](https://github.com/Render96/Render96ex/wiki/Build-Arguments) para sua linha de código `make`. Ele ficará dessa forma:
 
 ```
-make MODELPACK=1 -j4
-
-Você precisa de `MODELPACK = 1 'se estiver usando o pacote de modelo
+make -j4
 ```
 
 ### PARA AS TEXTURAS (Opcional)

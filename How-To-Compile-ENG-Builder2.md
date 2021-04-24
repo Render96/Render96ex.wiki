@@ -34,6 +34,6 @@ Select your msys folder
 
 ### 7. **A desktop shortcut will be created by default** and the build folder should pop up from your Render96ex-alpha repo folder. This should contain the game .exe (sm64.us.f3dex2e) and all of the files needed. Make sure you keep these files with the sm64.us.f3dex2e .exe file if you want to move them! You may also click the **Launch** button next to the Compile button to launch the game.
 
-### 8. Once the game is open, press the Pause button, press the Z button and go to the "MODELS" option, enable "Render96"
+### 8. Once the game is open, press the Pause button, press the Z button and go to the "MODELS" option, enable "Render96 v2.2". ONLY enable "Render96 Other v2.2" if you're playing with "Disable Billboards" (in-game setting) set to disabled
 
 Voila, the build should be done. Enjoy!

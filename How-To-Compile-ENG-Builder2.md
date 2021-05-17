@@ -17,7 +17,11 @@ Select your msys folder
 
 ### 4. Ensure these options are selected
 * 4a. On the Source page: **Click Render96ex** branch: **Alpha**
-* 4b. On the Savable Options page: **CHECK** "Download Only Latest Changes": "Repo" to speed up repo download and save some space, and (if you want) change any other options on this page
+* 4b. On the Savable Options page: **SELECT** RT64 if your graphics card is capable of ray tracing.<br/>
+RT64 renderer minimum requirements:<br/>
+NVIDIA GTX 1060 6GB/AMD Radeon RX 6700 XT, 64-bit Windows 10, Version 2004<br/>
+![DXR supported GPUs](https://www.nvidia.com/content/dam/en-zz/Solutions/geforce/news/geforce-rtx-gtx-dxr/geforce-rtx-gtx-dxr-supported-gpus-march-2019.png)
+**CHECK** "Download Only Latest Changes": "Repo" to speed up repo download and save some space, and change any other options you want on this page
 
 ### 5. Secure a copy of Super Mario 64 (US) (We will never tell you how to do this)
 * It should be a **.z64**, **.n64** or **.v64**
@@ -27,13 +31,13 @@ Select your msys folder
 * 5a. Hit Download
 * 5b. Select your ROM (Builder2 will rename it for you when you select it)
 
-### 6. Navigate to the "Models" page of the builder, check Render96, and click "Install DynOS Packs"
+### 6. Navigate to the "Models", "Packs" page of the builder, check Render96, and click "Install DynOS Packs"
 * 6a. Go to the "Textures" page, here you can pick a texture pack for your game
 * 6b. On the "Overview" page, check if you're satisfied with your current settings
 * 6c. Hit **Compile**, and that should be it
 
 ### 7. **A desktop shortcut will be created by default** and the build folder should pop up from your Render96ex-alpha repo folder. This should contain the game .exe (sm64.us.f3dex2e) and all of the files needed. Make sure you keep these files with the sm64.us.f3dex2e .exe file if you want to move them! You may also click the **Launch** button next to the Compile button to launch the game.
 
-### 8. Once the game is open, press the Pause button, press the Z button and go to the "MODELS" option, enable "Render96 v2.2". ONLY enable "Render96 Other v2.2" if you're playing with "Disable Billboards" (in-game setting) set to disabled
+### 8. Once the game is open, press the Pause button, press the Z button and go to the "MODEL PACKS" option, enable "Render96 DynOs v3.0" or "Render96 DynOs v3.0 rtx" if your renderer is RT64. ONLY enable "Render96 Other v2.2" if the in-game setting "Disable Billboards" is set to disabled
 
 Voila, the build should be done. Enjoy!

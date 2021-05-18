@@ -16,10 +16,10 @@
 Select your msys folder
 
 ### 4. Ensure these options are selected
-* 4a. On the Source page: **Click Render96ex** branch: **Alpha**
+* 4a. On the Source page: **Click Render96ex** branch: **Alpha** or **tester_rt64alpha** if you want to use ray tracing
 * 4b. On the Savable Options page: **SELECT** RT64 if your graphics card is capable of ray tracing.<br/>
 RT64 renderer minimum requirements:<br/>
-NVIDIA GTX 1060 6GB/AMD Radeon RX 6700 XT, 64-bit Windows 10, Version 2004<br/>
+NVIDIA GTX 1060 6GB/AMD Radeon RX 6700 XT, 64-bit Windows 10, Version 2004
 ![DXR supported GPUs](https://www.nvidia.com/content/dam/en-zz/Solutions/geforce/news/geforce-rtx-gtx-dxr/geforce-rtx-gtx-dxr-supported-gpus-march-2019.png)
 **CHECK** "Download Only Latest Changes": "Repo" to speed up repo download and save some space, and change any other options you want on this page
 

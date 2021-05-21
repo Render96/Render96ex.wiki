@@ -4,13 +4,14 @@
 
 <img src="https://pbs.twimg.com/profile_images/1276670345093812226/34bWW9Ak_400x400.jpg" width="32" height="32">   [**@KiritoDev**](https://twitter.com/KiritoDev) <img src="https://cdn.cms-twdigitalassets.com/content/dam/help-twitter/twitter-logo.png" width="16" height="16"> 
 
->* Lead Render96 Coder
+>* Ex Lead Render96 Coder
 >* Worked on: translations, switch port, image refactoring, luigi code
 
 <img src="https://pbs.twimg.com/profile_images/1368812085895921664/pota-k2I_400x400.jpg" width="32" height="32">   [**@DorfDork**](https://twitter.com/DorfDork) <img src="https://cdn.cms-twdigitalassets.com/content/dam/help-twitter/twitter-logo.png" width="16" height="16"> 
 
 >* Leads Render96 Project
->* Worked on: luigi code, blargg, motos
+>* Current Lead Render96 Coder
+>* Worked on: luigi code, blargg, motos, audio rework, maintains support on multiple codebases.
 
 <img src="https://cdn.discordapp.com/avatars/209042694226444289/869a66f71497bc7b55ac1ba465811b81.png?size=128" width="32" height="32">   [**@fgsfds**](https://github.com/fgsfdsfgs) <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="16" height="16"> 
 

@@ -1,6 +1,6 @@
 ### 1.  Installing **MSYS2** 
 * 1a. Download here: (64-bit is recommended)<br/>
-  64-bit: https://github.com/msys2/msys2-installer/releases/download/2021-06-04/msys2-x86_64-20210604.exe<br/>
+  64-bit: https://github.com/msys2/msys2-installer/releases/download/2021-07-25/msys2-x86_64-20210725.exe<br/>
   32-bit: https://github.com/msys2/msys2-installer/releases/download/2020-05-17/msys2-i686-20200517.exe
 * 1b. If this link is dead, go to https://github.com/msys2/msys2-installer/releases/latest and click on the link that ends in **.exe** (not .sfx.exe)
 * 1c. Run the installer
@@ -18,7 +18,7 @@ Select your msys folder
 ### 4. Ensure these options are selected
 * 4a. On the Source page: **Click Render96ex** branch: **Alpha** or **tester_rt64alpha** if you want to use ray tracing
 * 4b. On the Savable Options page: **SELECT** RT64 if your graphics card is capable of ray tracing.<br/>
-RT64 renderer minimum requirements:<br/>
+RT64 render API minimum requirements:<br/>
 NVIDIA GTX 1060 6GB/AMD Radeon RX 6700 XT, 64-bit Windows 10, Version 2004
 ![DXR supported GPUs](https://www.nvidia.com/content/dam/en-zz/Solutions/geforce/news/geforce-rtx-gtx-dxr/geforce-rtx-gtx-dxr-supported-gpus-march-2019.png)
 **CHECK** "Download Only Latest Changes": "Repo" to speed up repo download and save some space, and change any other options you want on this page
@@ -31,13 +31,13 @@ NVIDIA GTX 1060 6GB/AMD Radeon RX 6700 XT, 64-bit Windows 10, Version 2004
 * 5a. Hit Download
 * 5b. Select your ROM (Builder2 will rename it for you when you select it)
 
-### 6. Navigate to the "Models", "Packs" page of the builder, check Render96, and click "Install DynOS Packs"
-* 6a. Go to the "Textures" page, here you can pick a texture pack for your game
+### 6. Navigate to the "Models", "Packs" page of the builder, check Render96, and click "Install DynOS Packs" (no recompile needed)
+* 6a. Go to the "Textures" page, here you can pick a texture pack for your game (no recompile needed)
 * 6b. On the "Overview" page, check if you're satisfied with your current settings
 * 6c. Hit **Compile**, and that should be it
 
 ### 7. **A desktop shortcut will be created by default** and the build folder should pop up from your Render96ex-alpha repo folder. This should contain the game .exe (sm64.us.f3dex2e) and all of the files needed. Make sure you keep these files with the sm64.us.f3dex2e .exe file if you want to move them! You may also click the **Launch** button next to the Compile button to launch the game.
 
-### 8. Once the game is open, press the Pause button, press the Z button and go to the "MODEL PACKS" option, enable "Render96 DynOs v3.0" or "Render96 DynOs v3.0 rtx" if your renderer is RT64. Press R, select GAME, and enable "Disable Billboards". ONLY enable "Render96 Other v2.2" if the in-game setting "Disable Billboards" is set to disabled
+### 8. Once the game is open, press the Pause button, press the Z button and go to the "MODEL PACKS" option, enable "Render96 DynOs v3.0" or "Render96 DynOs v3.0 rtx" if your render API is RT64. Press R, select GAME, and enable "Disable Billboards". ONLY enable "Render96 Other v2.2" if the in-game setting "Disable Billboards" is set to disabled. Press B, select DISPLAY, and enable "60 Fps" (both optional).
 
 Voila, the build should be done. Enjoy!

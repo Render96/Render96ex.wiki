@@ -38,6 +38,6 @@ NVIDIA GTX 1060 6GB/AMD Radeon RX 6700 XT, 64-bit Windows 10, Version 2004
 
 ### 7. **A desktop shortcut will be created by default** and the build folder should pop up from your Render96ex-alpha repo folder. This should contain the game .exe (sm64.us.f3dex2e) and all of the files needed. Make sure you keep these files with the sm64.us.f3dex2e .exe file if you want to move them! You may also click the **Launch** button next to the Compile button to launch the game.
 
-### 8. Once the game is open, press the Pause button, press the Z button and go to the "MODEL PACKS" option, enable "Render96 DynOs v3.0" or "Render96 DynOs v3.0 rtx" if your render API is RT64. Press R, select GAME, and enable "Disable Billboards". ONLY enable "Render96 Other v2.2" if the in-game setting "Disable Billboards" is set to disabled. Press B, select DISPLAY, and enable "60 Fps" (both optional).
+### 8. Once the game is open, press the Pause button, press the Z button and go to the "MODEL PACKS" option, enable "Render96 DynOs v3.2" or "Render96 DynOs v3.0 rtx" if your render API is RT64. Enable the characters: "Render96 Mario v3.0", "Render96 Luigi v3.0", "Render96 Wario v3.0". Press R, select GAME, and enable "Disable Billboards". ONLY enable "Render96 Other v2.2" if the in-game setting "Disable Billboards" is set to disabled. Press B, select DISPLAY, and enable "60 Fps" (both optional).
 
 Voila, the build should be done. Enjoy!

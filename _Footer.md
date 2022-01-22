@@ -4,7 +4,7 @@
 
 <img src="https://pbs.twimg.com/profile_images/1276670345093812226/34bWW9Ak_400x400.jpg" width="32" height="32">   [**@KiritoDev**](https://twitter.com/KiritoDev) <img src="https://cdn.cms-twdigitalassets.com/content/dam/help-twitter/twitter-logo.png" width="16" height="16"> 
 
->* Ex Lead Render96 Coder
+>* Lead Render96 Coder
 >* Worked on: translations, switch port, image refactoring, luigi code
 
 <img src="https://pbs.twimg.com/profile_images/1368812085895921664/pota-k2I_400x400.jpg" width="32" height="32">   [**@DorfDork**](https://twitter.com/DorfDork) <img src="https://cdn.cms-twdigitalassets.com/content/dam/help-twitter/twitter-logo.png" width="16" height="16"> 

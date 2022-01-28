@@ -1,6 +1,6 @@
 ### 1.  Installing **MSYS2** 
 * 1a. Download here: (64-bit is recommended)<br/>
-  64-bit: https://github.com/msys2/msys2-installer/releases/download/2022-01-18/msys2-x86_64-20220118.exe<br/>
+  64-bit: https://github.com/msys2/msys2-installer/releases/download/2022-01-28/msys2-x86_64-20220128.exe<br/>
   32-bit: https://github.com/msys2/msys2-installer/releases/download/2020-05-17/msys2-i686-20200517.exe
 * 1b. If this link is dead, go to https://github.com/msys2/msys2-installer/releases/latest and click on the link that ends in **.exe** (not .sfx.exe)
 * 1c. Run the installer

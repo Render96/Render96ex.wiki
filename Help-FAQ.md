@@ -123,11 +123,11 @@ Additionally, you can add a shallow clone to make the cloning way faster/less re
 
 Github link | Description | Refresh
 --- | --- | ---
-https://github.com/n64decomp/sm64        | ** A full decompilation of Super Mario 64 (J), (U), (E), and (SH). Builds a matching ROM, not an .exe ** | Refresh 14
+https://github.com/n64decomp/sm64        | ** A full decompilation of Super Mario 64 (J), (U), (E), and (SH). Builds a matching ROM, not an .exe ** | Refresh 15
 https://github.com/s4Ys369/CHEATERex     | ** Fork of sm64pc/sm64ex with additional patches built-in. **                                            | Refresh 11
-https://github.com/sm64-port/sm64-port   | ** Builds native SM64 executables **                                                                  | Refresh 12
+https://github.com/sm64-port/sm64-port   | ** Builds native SM64 executables **                                                                  | Refresh 14
 https://github.com/sm64pc/sm64ex         | ** Fork of sm64-port/sm64-port with additional features. **                                              | Refresh 11
-https://github.com/djoslin0/sm64ex-coop  | ** A mod for the PC port where two people can play online together. **                                   | Refresh 11
-https://github.com/AloXado320/sm64ex-alo | ** sm64ex updated to refresh 14 with quality of life fixes and additional features such as PuppyCam 2, Kaze's MOP, console compatibility, and more. **                           | Refresh 14
+https://github.com/djoslin0/sm64ex-coop  | ** A mod for the PC port where two people can play online together. **                                   | Refresh 12
+https://github.com/AloXado320/sm64ex-alo | ** sm64ex updated to the latest Refresh with quality of life fixes and additional features such as PuppyCam 2, Kaze's MOP, console compatibility, and more. **                           | Refresh 15
 https://github.com/Render96/Render96ex   | ** A fork of sm64ex with additional features meant for the Render96 Project **                          | Refresh 11
 ---

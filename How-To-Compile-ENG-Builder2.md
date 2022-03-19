@@ -1,6 +1,6 @@
-### 1.  Installing **MSYS2** 
+### 1. Installing **MSYS2** 
 * 1a. Download here: (64-bit is recommended)<br/>
-  64-bit: https://github.com/msys2/msys2-installer/releases/download/2022-01-28/msys2-x86_64-20220128.exe<br/>
+  64-bit: https://github.com/msys2/msys2-installer/releases/download/2022-03-19/msys2-x86_64-20220319.exe<br/>
   32-bit: https://github.com/msys2/msys2-installer/releases/download/2020-05-17/msys2-i686-20200517.exe
 * 1b. If this link is dead, go to https://github.com/msys2/msys2-installer/releases/latest and click on the link that ends in **.exe** (not .sfx.exe)
 * 1c. Run the installer
@@ -25,19 +25,37 @@ NVIDIA GTX 1060 6GB/AMD Radeon RX 6700 XT, 64-bit Windows 10, Version 2004
 
 ### 5. Secure a copy of Super Mario 64 (US) (We will never tell you how to do this)
 * It should be a **.z64**, **.n64** or **.v64**
-* If you have an .exe instead of an .n64 / .z64 / .v64 delete it, run an antivirus scan if you tried to run it before
-* If you have a .v64 or .n64, Builder2 converts those to .z64 when you select them, so you don't need to worry about that anymore
+* If you have an .exe instead of an .z64 / .n64 / .v64 delete it, run an antivirus scan if you tried to run it before
+* If you have a .n64 or .v64, Builder2 converts those to .z64 when you select them, so you don't need to worry about that anymore
 * If you get an error about the baserom having the wrong hash, that means the ROM you selected is extended or a romhack. Ensure you're providing an unmodified ROM
 * 5a. Hit Download
-* 5b. Select your ROM (Builder2 will rename it for you when you select it)
+* 5b. Select your ROM (Builder2 will rename it for you when you select it)<br/>
+Don't worry if the ROM prompt doesn't appear. If that's the case your ROM is set up correctly.
 
-### 6. Navigate to the "Models", "Packs" page of the builder, check Render96, and click "Install DynOS Packs" (no recompile needed)
-* 6a. Go to the "Textures" page, here you can pick a texture pack for your game (no recompile needed)
-* 6b. On the "Overview" page, check if you're satisfied with your current settings
-* 6c. Hit **Compile**, and that should be it
+### 6. Set up Render96 and any other mods
+* 6a. Navigate to the "Models", "Packs" page of the builder, check Render96, and click "Install DynOS Packs" (no recompile needed)
+* 6b. Go to the "Levels" page, check:
+  - Render96 Bob-omb Battlefield
+  - Render96 Bowser 1
+  - Render96 Bowser 2
+  - Render96 Cool, Cool Mountain
+  - Render96 Jolly Roger Bay
+  - Render96 Whomp's Fortress
+* 6c. Go to the "Patches" page, here you can pick patches for your game
+* 6d. Go to the "Textures" page, select Render96 HD or Render96 HD B-side and click Install/Update (no recompile needed)
+* 6e. On the "Overview" page, check if you're satisfied with your current settings
+* 6f. Hit **Compile**, and that should be it
 
-### 7. **A desktop shortcut will be created by default** and the build folder should pop up from your Render96ex-tester_rt64alpha repo folder. This should contain the game .exe (sm64.us.f3dex2e) and all of the files needed. Make sure you keep these files with the sm64.us.f3dex2e .exe file if you want to move them! You may also click the **Launch** button next to the Compile button to launch the game.
+### 7. Once the game is successfully compiled
+By default, **a desktop shortcut will be created** and the build folder should pop up from your Render96ex-tester_rt64alpha repo folder. This should contain the game .exe (sm64.us.f3dex2e) and all of the files needed. Make sure you keep these files with the sm64.us.f3dex2e .exe file if you want to move them! You may also click the **Launch** button next to the Compile button to launch the game.
 
-### 8. Once the game is open, press the Pause button, press the Z button and go to the "MODEL PACKS" option, enable "Render96 DynOs v3.2" or "Render96 DynOs v3.0 rtx" if your render API is RT64. Enable the characters: "Render96 Mario v3.0", "Render96 Luigi v3.0", "Render96 Wario v3.0". Press R, select GAME, and enable "Disable Billboards". ONLY enable "Render96 Other v2.2" if the in-game setting "Disable Billboards" is set to disabled. Press B, select DISPLAY, and enable "60 Fps" (both optional).
+### 8. Once the game is open
+Press the Pause button, press the crouch button and go to the "MODEL PACKS" option, enable:
+- "Render96 DynOs v3.2" or "Render96 DynOs v3.0 rtx" if your render API is RT64
+- "Render96 Mario v3.0"*****
+- "Render96 Luigi v3.0"*****
+- "Render96 Wario v3.0"*****
+***** Characters are up to date<br/>
+Press the camera switch button, select GAME, and enable "Disable Billboards". Press the punch button, select DISPLAY, and enable "60 Fps" (both optional).<br/><br/>
 
 Voila, the build should be done. Enjoy!

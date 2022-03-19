@@ -52,10 +52,10 @@ By default, **a desktop shortcut will be created** and the build folder should p
 ### 8. Once the game is open
 Press the Pause button, press the crouch button and go to the "MODEL PACKS" option, enable:
 - "Render96 DynOs v3.2" or "Render96 DynOs v3.0 rtx" if your render API is RT64
-- "Render96 Mario v3.0"*****
-- "Render96 Luigi v3.0"*****
-- "Render96 Wario v3.0"*****
-***** Characters are up to date<br/>
+- "Render96 Mario v3.0"`*`
+- "Render96 Luigi v3.0"`*`
+- "Render96 Wario v3.0"`*`<br/>
+`*` Characters are up to date<br/>
 Press the camera switch button, select GAME, and enable "Disable Billboards". Press the punch button, select DISPLAY, and enable "60 Fps" (both optional).<br/><br/>
 
 Voila, the build should be done. Enjoy!

@@ -1,6 +1,6 @@
 ### 1. Installing **MSYS2** 
 * 1a. Download here: (64-bit is recommended)<br/>
-  64-bit: https://github.com/msys2/msys2-installer/releases/download/2022-03-19/msys2-x86_64-20220319.exe<br/>
+  64-bit: https://github.com/msys2/msys2-installer/releases/download/2022-05-03/msys2-x86_64-20220503.exe<br/>
   32-bit: https://github.com/msys2/msys2-installer/releases/download/2020-05-17/msys2-i686-20200517.exe
 * 1b. If this link is dead, go to https://github.com/msys2/msys2-installer/releases/latest and click on the link that ends in **.exe** (not .sfx.exe)
 * 1c. Run the installer
@@ -16,7 +16,7 @@
 Select your msys folder
 
 ### 4. Ensure these options are selected
-* 4a. On the Source page: **Click Render96ex** branch: **tester_rt64alpha**
+* 4a. On the Source page: **Click Render96ex** branch: **tester_rt64alpha** for Odyssey Mario's Moveset or **tester** for new sound system
 * 4b. On the Savable Options page: **SELECT** RT64 if your graphics card is capable of ray tracing.<br/>
 RT64 render API minimum requirements:<br/>
 NVIDIA GTX 1060 6GB/AMD Radeon RX 6700 XT, 64-bit Windows 10, Version 2004

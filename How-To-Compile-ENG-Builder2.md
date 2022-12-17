@@ -1,7 +1,13 @@
 ### 1. Installing **MSYS2** 
 * 1a. Download here: (64-bit is recommended)<br/>
-  64-bit: https://github.com/msys2/msys2-installer/releases/download/2022-10-28/msys2-x86_64-20221028.exe<br/>
-  32-bit: https://github.com/msys2/msys2-installer/releases/download/2020-05-17/msys2-i686-20200517.exe
+  **64-bit**<br/>
+  Windows 8+:<br/>
+  https://github.com/msys2/msys2-installer/releases/download/2022-12-16/msys2-x86_64-20221216.exe<br/>
+  Windows 7-:<br/>
+  https://github.com/msys2/msys2-installer/releases/download/2022-12-16/msys2-base-x86_64-20221216.sfx.exe<br/><br/>
+
+  **32-bit**<br/>
+  https://github.com/msys2/msys2-installer/releases/download/2020-05-17/msys2-i686-20200517.exe
 * 1b. If this link is dead, go to https://github.com/msys2/msys2-installer/releases/latest and click on the link that ends in **.exe** (not .sfx.exe)
 * 1c. Run the installer
 * 1d. Uncheck "Run msys" after it's finished installing

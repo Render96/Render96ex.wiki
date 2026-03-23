@@ -2,9 +2,9 @@
 * 1a. Download here: (64-bit is recommended)<br/>
   **64-bit**<br/>
   Windows 10+:<br/>
-  https://github.com/msys2/msys2-installer/releases/download/2025-08-30/msys2-x86_64-20250830.exe<br/>
+  https://github.com/msys2/msys2-installer/releases/download/2026-03-22/msys2-x86_64-20260322.exe<br/>
   Windows 7-8.1:<br/>
-  https://github.com/msys2/msys2-installer/releases/download/2025-08-30/msys2-base-x86_64-20250830.sfx.exe<br/><br/>
+  https://github.com/msys2/msys2-installer/releases/download/2026-03-22/msys2-base-x86_64-20260322.sfx.exe<br/><br/>
 
   **32-bit**<br/>
   https://github.com/msys2/msys2-installer/releases/download/2020-05-17/msys2-i686-20200517.exe
